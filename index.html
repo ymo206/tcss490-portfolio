@@ -2,712 +2,719 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Yusuf Mohamoud's Computer Science portfolio at the University of Washington Tacoma.">
-    <title>Yusuf Mohamoud | Computer Science Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+        content="Yusuf Mohamoud's Computer Science portfolio at the University of Washington Tacoma.">
+  <title>Yusuf Mohamoud | Computer Science Portfolio</title>
 
-    <style>
-        :root {
-            --bg: #0b1120;
-            --surface: #111c31;
-            --surface-alt: #182640;
-            --text: #e8eef9;
-            --muted: #a7b7cd;
-            --accent: #64d8cb;
-            --border: #304057;
-        }
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111c31;
+      --surface-alt: #182640;
+      --text: #e8eef9;
+      --muted: #a7b7cd;
+      --accent: #64d8cb;
+      --border: #304057;
+    }
 
-        * {
-            box-sizing: border-box;
-        }
+    * {
+      box-sizing: border-box;
+    }
 
-        html {
-            scroll-behavior: smooth;
-        }
+    html {
+      scroll-behavior: smooth;
+    }
 
-        body {
-            margin: 0;
-            background: var(--bg);
-            color: var(--text);
-            font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.65;
-        }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
 
-        a {
-            color: var(--accent);
-        }
+    a {
+      color: var(--accent);
+    }
 
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
-        header {
-            background: rgba(11, 17, 32, 0.96);
-            border-bottom: 1px solid var(--border);
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
+    header {
+      background: rgba(11, 17, 32, 0.96);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
 
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 20px;
-            padding: 18px 0;
-        }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 18px 0;
+    }
 
-        .logo {
-            font-size: 1.15rem;
-            font-weight: bold;
-            text-decoration: none;
-            color: var(--text);
-        }
+    .logo {
+      font-size: 1.15rem;
+      font-weight: bold;
+      text-decoration: none;
+      color: var(--text);
+    }
 
-        .nav-links {
-            display: flex;
-            gap: 22px;
-            flex-wrap: wrap;
-        }
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
 
-        .nav-links a {
-            color: var(--muted);
-            text-decoration: none;
-        }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
 
-        .nav-links a:hover {
-            color: var(--accent);
-        }
+    .nav-links a:hover {
+      color: var(--accent);
+    }
 
-        section {
-            padding: 75px 0;
-        }
+    section {
+      padding: 75px 0;
+    }
 
-        .hero {
-            padding: 100px 0 85px;
-        }
+    .hero {
+      padding: 100px 0 85px;
+    }
 
-        .eyebrow {
-            color: var(--accent);
-            font-weight: bold;
-        }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: bold;
+    }
 
-        h1 {
-            font-size: clamp(2.5rem, 6vw, 4rem);
-            line-height: 1.15;
-            margin: 12px 0;
-        }
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      line-height: 1.15;
+      margin: 12px 0;
+    }
 
-        h2 {
-            font-size: 2rem;
-            margin-top: 0;
-        }
+    h2 {
+      font-size: 2rem;
+      margin-top: 0;
+    }
 
-        h3 {
-            margin: 15px 0 10px;
-        }
+    h3 {
+      margin: 15px 0 10px;
+    }
 
-        .lead {
-            color: var(--muted);
-            max-width: 720px;
-            font-size: 1.15rem;
-        }
+    .lead {
+      color: var(--muted);
+      max-width: 720px;
+      font-size: 1.15rem;
+    }
 
-        .section-description {
-            color: var(--muted);
-            max-width: 760px;
-        }
+    .section-description {
+      color: var(--muted);
+      max-width: 760px;
+    }
 
-        .button {
-            display: inline-block;
-            padding: 12px 20px;
-            margin: 15px 10px 0 0;
-            border-radius: 8px;
-            background: var(--accent);
-            color: var(--bg);
-            text-decoration: none;
-            font-weight: bold;
-        }
+    .button {
+      display: inline-block;
+      padding: 12px 20px;
+      margin: 15px 10px 0 0;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--bg);
+      text-decoration: none;
+      font-weight: bold;
+    }
 
-        .button.secondary {
-            background: transparent;
-            color: var(--accent);
-            border: 1px solid var(--accent);
-        }
+    .button.secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
 
-        .skills-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 25px;
-        }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
 
-        .skill {
-            padding: 10px 16px;
-            border: 1px solid var(--border);
-            background: var(--surface);
-            border-radius: 8px;
-        }
+    .skill {
+      padding: 10px 16px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 8px;
+    }
 
-        .artifact-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 22px;
-            margin-top: 30px;
-        }
+    .artifact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
 
-        .artifact-card {
-            padding: 26px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-        }
+    .artifact-card {
+      padding: 26px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
 
-        .artifact-card.featured {
-            border-color: #315c63;
-        }
+    .artifact-card.featured {
+      border-color: #315c63;
+    }
 
-        .card-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
 
-        .artifact-number {
-            color: var(--accent);
-            font-size: 0.8rem;
-            font-weight: bold;
-            letter-spacing: 1px;
-        }
+    .artifact-number {
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
 
-        .status {
-            font-size: 0.8rem;
-            border-radius: 20px;
-            padding: 5px 10px;
-        }
+    .status {
+      font-size: 0.8rem;
+      border-radius: 20px;
+      padding: 5px 10px;
+    }
 
-        .status.complete {
-            background: #173f3c;
-            color: #a3f4dc;
-        }
+    .status.complete {
+      background: #173f3c;
+      color: #a3f4dc;
+    }
 
-        .status.planned {
-            background: #3a3344;
-            color: #dfc8ff;
-        }
+    .status.planned {
+      background: #3a3344;
+      color: #dfc8ff;
+    }
 
-        .card-symbol {
-            font-size: 2rem;
-            color: var(--accent);
-            margin-top: 20px;
-        }
+    .card-symbol {
+      font-size: 2rem;
+      color: var(--accent);
+      margin-top: 20px;
+    }
 
-        .artifact-card p {
-            color: var(--muted);
-        }
+    .artifact-card p {
+      color: var(--muted);
+    }
 
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 20px 0;
-        }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 20px 0;
+    }
 
-        .tags span {
-            border: 1px solid var(--border);
-            border-radius: 6px;
-            padding: 4px 9px;
-            font-size: 0.8rem;
-        }
+    .tags span {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 9px;
+      font-size: 0.8rem;
+    }
 
-        .card-link {
-            display: block;
-            margin-top: 10px;
-            text-decoration: none;
-            font-weight: bold;
-        }
+    .card-link {
+      display: block;
+      margin-top: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
 
-        .card-foot {
-            color: var(--muted);
-            font-size: 0.9rem;
-        }
+    .card-foot {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
 
-        footer {
-            border-top: 1px solid var(--border);
-            color: var(--muted);
-            padding: 25px 0;
-            text-align: center;
-        }
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      padding: 25px 0;
+      text-align: center;
+    }
 
-        @media (max-width: 700px) {
-            .artifact-grid {
-                grid-template-columns: 1fr;
-            }
+    @media (max-width: 700px) {
+      .artifact-grid {
+        grid-template-columns: 1fr;
+      }
 
-            nav {
-                align-items: flex-start;
-                flex-direction: column;
-            }
+      nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
 
-            section {
-                padding: 55px 0;
-            }
-        }
-    </style>
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
+  <header>
     <div class="container">
-        <nav>
-            <a class="logo" href="#home">Yusuf Mohamoud</a>
+      <nav>
+        <a class="logo" href="#home">
+          Yusuf Mohamoud
+        </a>
 
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#artifacts">Artifacts</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#artifacts">Artifacts</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
     </div>
-</header>
+  </header>
 
-<main>
+  <main>
 
     <!-- HOME -->
     <section id="home" class="hero">
-        <div class="container">
-            <p class="eyebrow">
-                Computer Science Student | UW Tacoma
-            </p>
+      <div class="container">
+        <p class="eyebrow">
+          Computer Science Student | UW Tacoma
+        </p>
 
-            <h1>Hi, I'm Yusuf Mohamoud.</h1>
+        <h1>Hi, I'm Yusuf Mohamoud.</h1>
 
-            <p class="lead">
-                I'm a senior pursuing a Bachelor of Arts in
-                Computer Science at the University of Washington
-                Tacoma. This portfolio highlights my projects,
-                technical skills, and what I've learned while
-                working on different software development projects.
-            </p>
+        <p class="lead">
+          I'm a senior pursuing a Bachelor of Arts in
+          Computer Science at the University of Washington
+          Tacoma. This portfolio highlights my projects,
+          technical skills, and what I've learned while
+          working on different software development projects.
+        </p>
 
-            <a class="button" href="#artifacts">
-                View My Projects
-            </a>
+        <a class="button" href="#artifacts">
+          View My Projects
+        </a>
 
-            <a class="button secondary"
-               href="https://github.com/ymo206"
-               target="_blank"
-               rel="noopener noreferrer">
-                My GitHub
-            </a>
-        </div>
+        <a class="button secondary"
+           href="https://github.com/ymo206"
+           target="_blank"
+           rel="noopener noreferrer">
+          My GitHub
+        </a>
+      </div>
     </section>
 
     <!-- ABOUT -->
     <section id="about">
-        <div class="container">
-            <h2>About Me</h2>
+      <div class="container">
+        <h2>About Me</h2>
 
-            <p class="section-description">
-                I'm a Computer Science student at UW Tacoma with
-                an interest in software development, web
-                development, and learning new technologies.
-                Through my coursework, I've worked with
-                programming languages such as Java, Python,
-                HTML, CSS, and JavaScript.
-            </p>
+        <p class="section-description">
+          I'm a Computer Science student at UW Tacoma with
+          an interest in software development, web
+          development, and learning new technologies.
+          Through my coursework, I've worked with
+          programming languages such as Java, Python,
+          HTML, CSS, and JavaScript.
+        </p>
 
-            <p class="section-description">
-                I'm continuing to build projects that help me
-                improve my programming skills and gain more
-                experience working with software development
-                tools. I'm also interested in internship
-                opportunities where I can apply what I've learned.
-            </p>
-        </div>
+        <p class="section-description">
+          I'm continuing to build projects that help me
+          improve my programming skills and gain more
+          experience working with software development
+          tools. I'm also interested in internship
+          opportunities where I can apply what I've learned.
+        </p>
+      </div>
     </section>
 
     <!-- SKILLS -->
     <section id="skills">
-        <div class="container">
-            <h2>Technical Skills</h2>
+      <div class="container">
+        <h2>Technical Skills</h2>
 
-            <p class="section-description">
-                Languages, technologies, and development tools
-                I've worked with through coursework and projects.
-            </p>
+        <p class="section-description">
+          Languages, technologies, and development tools
+          I've worked with through coursework and projects.
+        </p>
 
-            <div class="skills-grid">
-                <span class="skill">Java</span>
-                <span class="skill">Python</span>
-                <span class="skill">HTML</span>
-                <span class="skill">CSS</span>
-                <span class="skill">JavaScript</span>
-                <span class="skill">Git</span>
-                <span class="skill">GitHub</span>
-                <span class="skill">GitHub Pages</span>
-                <span class="skill">Claude Code</span>
-                <span class="skill">Software Development</span>
-                <span class="skill">Debugging</span>
-            </div>
+        <div class="skills-grid">
+          <span class="skill">Java</span>
+          <span class="skill">Python</span>
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">Git</span>
+          <span class="skill">GitHub</span>
+          <span class="skill">GitHub Pages</span>
+          <span class="skill">Claude Code</span>
+          <span class="skill">Software Development</span>
+          <span class="skill">Debugging</span>
         </div>
+      </div>
     </section>
 
     <!-- ARTIFACTS -->
     <section id="artifacts">
-        <div class="container">
-            <h2>My Artifacts</h2>
+      <div class="container">
+        <h2>My Artifacts</h2>
 
-            <p class="section-description">
-                Projects I've worked on throughout TCSS 490.
-                Each artifact focuses on developing a different
-                technical skill or understanding of software development.
+        <p class="section-description">
+          Projects I've worked on throughout TCSS 490.
+          Each artifact focuses on developing a different
+          technical skill or understanding of software development.
+        </p>
+
+        <div class="artifact-grid">
+
+          <!-- ARTIFACT 1 -->
+          <article class="artifact-card featured">
+            <div class="card-top">
+              <span class="artifact-number">
+                ARTIFACT 01
+              </span>
+
+              <span class="status complete">
+                Completed
+              </span>
+            </div>
+
+            <div class="card-symbol">⌘</div>
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+              My first artifact was creating this portfolio
+              website using HTML and CSS. It includes
+              information about me, my skills, my projects,
+              and ways to contact me.
             </p>
 
-            <div class="artifact-grid">
+            <p>
+              This project helped me get more comfortable
+              structuring a website and publishing it
+              through GitHub Pages. I also learned how
+              to update the website and troubleshoot
+              deployment issues.
+            </p>
 
-                <!-- ARTIFACT 1 -->
-                <article class="artifact-card featured">
-                    <div class="card-top">
-                        <span class="artifact-number">
-                            ARTIFACT 01
-                        </span>
-
-                        <span class="status complete">
-                            Completed
-                        </span>
-                    </div>
-
-                    <div class="card-symbol">⌘</div>
-                    <h3>Personal Portfolio Website</h3>
-
-                    <p>
-                        My first artifact was creating this portfolio
-                        website using HTML and CSS. It includes
-                        information about me, my skills, my projects,
-                        and ways to contact me.
-                    </p>
-
-                    <p>
-                        This project helped me get more comfortable
-                        structuring a website and publishing it
-                        through GitHub Pages. I also learned how
-                        to update the website and troubleshoot
-                        deployment issues.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>GitHub Pages</span>
-                    </div>
-
-                    <a class="card-link" href="#home">
-                        View This Portfolio ↗
-                    </a>
-                </article>
-
-                <!-- ARTIFACT 2 -->
-                <article class="artifact-card featured">
-                    <div class="card-top">
-                        <span class="artifact-number">
-                            ARTIFACT 02
-                        </span>
-
-                        <span class="status complete">
-                            Completed
-                        </span>
-                    </div>
-
-                    <div class="card-symbol">✓</div>
-                    <h3>Simple To-Do List</h3>
-
-                    <p>
-                        A simple web application I built using
-                        HTML, CSS, JavaScript, and Claude Code.
-                        It lets me add, complete, and delete tasks
-                        while saving them in my browser.
-                    </p>
-
-                    <p>
-                        I chose this project because I wanted
-                        something I could use to keep track of
-                        school assignments and everyday tasks.
-                        Using Claude Code helped me learn how to
-                        work with an AI coding tool while using
-                        GitHub to manage my project.
-                    </p>
-
-                    <p>
-                        I also ran into issues pushing my code,
-                        which helped me understand GitHub
-                        permissions and pull requests better.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>Claude Code</span>
-                    </div>
-
-                    <a class="card-link"
-                       href="https://ymo206.github.io/todo-list/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Live Project ↗
-                    </a>
-
-                    <a class="card-link"
-                       href="https://github.com/ymo206/todo-list"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View GitHub Repository ↗
-                    </a>
-                </article>
-
-                <!-- ARTIFACT 3 -->
-                <article class="artifact-card featured">
-                    <div class="card-top">
-                        <span class="artifact-number">
-                            ARTIFACT 03
-                        </span>
-
-                        <span class="status complete">
-                            Completed
-                        </span>
-                    </div>
-
-                    <div class="card-symbol">↳</div>
-                    <h3>To-Do List: Break Down with Claude</h3>
-
-                    <p>
-                        An extension of my Artifact 2 to-do
-                        list. A Break Down button asks Claude
-                        to split a big task into smaller steps.
-                        I review the suggestions and choose
-                        which ones to add.
-                    </p>
-
-                    <p>
-                        A small Python helper runs Claude Code,
-                        and regular code checks the response
-                        before it gets displayed.
-                    </p>
-
-                    <p>
-                        The first real run failed because
-                        Claude Code wasn't logged in and the
-                        helper wasn't reading the error correctly.
-                        Fixing this helped me understand how
-                        to troubleshoot problems between the
-                        AI model and the rest of the application.
-                        I also used GitHub Codespaces to work
-                        around device limitations.
-                    </p>
-
-                    <div class="tags">
-                        <span>JavaScript</span>
-                        <span>Python</span>
-                        <span>Claude Code</span>
-                    </div>
-
-                    <a class="card-link"
-                       href="https://github.com/ymo206/todo-list"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View GitHub Repository ↗
-                    </a>
-                </article>
-
-                <!-- ARTIFACT 4 -->
-                <article class="artifact-card featured">
-                    <div class="card-top">
-                        <span class="artifact-number">
-                            ARTIFACT 04
-                        </span>
-
-                        <span class="status complete">
-                            Built · User Feedback Received
-                        </span>
-                    </div>
-
-                    <div class="card-symbol">▤</div>
-                    <h3>Internship Application Tracker</h3>
-
-                    <p>
-                        A web application that helps students
-                        organize internship applications.
-                        Users can add and edit applications,
-                        track their statuses and deadlines,
-                        search and filter results, and back
-                        up their information using JSON
-                        import and export. Applications
-                        are saved in the browser.
-                    </p>
-
-                    <p>
-                        I developed my Internship Application Tracker using
-                        HTML, CSS, JavaScript, and Claude Code. Throughout
-                        the project, I worked on improving the application
-                        form, dashboard functionality, and overall design.
-                        This experience helped me strengthen my development,
-                        debugging, and testing skills while building a
-                        practical application for students.
-                    </p>
-
-                    <p>
-                        After testing the application, I shared it with another
-                        student to get feedback on the overall design and
-                        functionality. The feedback was positive about the clean
-                        layout, with a suggestion to connect application dates
-                        to different statuses. I thought this was a useful idea
-                        that could make tracking applications easier in a
-                        future update.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>GitHub Pages</span>
-                    </div>
-
-                    <a class="card-link"
-                       href="https://ymo206.github.io/internship-application-tracker/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Live Project ↗
-                    </a>
-
-                    <a class="card-link"
-                       href="https://github.com/ymo206/internship-application-tracker"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View GitHub Repository ↗
-                    </a>
-                </article>
-
-                <!-- ARTIFACT 5: MOONSHOT - WEEK 7 UPDATE -->
-                <article class="artifact-card featured">
-                    <div class="card-top">
-                        <span class="artifact-number">
-                            ARTIFACT 05
-                        </span>
-
-                        <span class="status planned">
-                            In Progress
-                        </span>
-                    </div>
-
-                    <div class="card-symbol">▦</div>
-                    <h3>Career Dashboard</h3>
-
-                    <p>
-                        For my Moonshot project, I'm expanding
-                        my original Internship Tracker into a
-                        larger Career Dashboard. It gives
-                        students one place to organize their
-                        job applications, interviews, resumes,
-                        and job search progress.
-                    </p>
-
-                    <p>
-                        I built and deployed the first version
-                        with application tracking, a status board,
-                        interview scheduling, analytics, and
-                        resume organization. The application
-                        also saves information in the browser
-                        so it stays there after refreshing.
-                    </p>
-
-                    <p>
-                        For Week 7, I improved the Application
-                        Board by adding drag and drop. Users
-                        can now move applications between
-                        status columns instead of editing each
-                        application separately. I also made
-                        sure statuses can be changed through
-                        a dropdown on mobile devices.
-                    </p>
-
-                    <p>
-                        I tested moving an application,
-                        refreshing the page to check whether
-                        the new status was saved, and changing
-                        statuses on mobile. All three tests
-                        passed. This helped me understand
-                        how the different parts of the
-                        dashboard work together. Next, I
-                        want to improve the app further
-                        and look into better ways to
-                        store application data.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>localStorage</span>
-                        <span>Claude Code</span>
-                    </div>
-
-                    <a class="card-link"
-                       href="https://ymo206.github.io/career-dashboard/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Live Project ↗
-                    </a>
-
-                    <a class="card-link"
-                       href="https://github.com/ymo206/career-dashboard"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View GitHub Repository ↗
-                    </a>
-                </article>
-
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>GitHub Pages</span>
             </div>
+
+            <a class="card-link" href="#home">
+              View This Portfolio ↗
+            </a>
+          </article>
+
+          <!-- ARTIFACT 2 -->
+          <article class="artifact-card featured">
+            <div class="card-top">
+              <span class="artifact-number">
+                ARTIFACT 02
+              </span>
+
+              <span class="status complete">
+                Completed
+              </span>
+            </div>
+
+            <div class="card-symbol">✓</div>
+            <h3>Simple To-Do List</h3>
+
+            <p>
+              A simple web application I built using
+              HTML, CSS, JavaScript, and Claude Code.
+              It lets me add, complete, and delete tasks
+              while saving them in my browser.
+            </p>
+
+            <p>
+              I chose this project because I wanted
+              something I could use to keep track of
+              school assignments and everyday tasks.
+              Using Claude Code helped me learn how to
+              work with an AI coding tool while using
+              GitHub to manage my project.
+            </p>
+
+            <p>
+              I also ran into issues pushing my code,
+              which helped me understand GitHub
+              permissions and pull requests better.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Claude Code</span>
+            </div>
+
+            <a class="card-link"
+               href="https://ymo206.github.io/todo-list/"
+               target="_blank"
+               rel="noopener noreferrer">
+              View Live Project ↗
+            </a>
+
+            <a class="card-link"
+               href="https://github.com/ymo206/todo-list"
+               target="_blank"
+               rel="noopener noreferrer">
+              View GitHub Repository ↗
+            </a>
+          </article>
+
+          <!-- ARTIFACT 3 -->
+          <article class="artifact-card featured">
+            <div class="card-top">
+              <span class="artifact-number">
+                ARTIFACT 03
+              </span>
+
+              <span class="status complete">
+                Completed
+              </span>
+            </div>
+
+            <div class="card-symbol">↳</div>
+            <h3>To-Do List: Break Down with Claude</h3>
+
+            <p>
+              An extension of my Artifact 2 to-do
+              list. A Break Down button asks Claude
+              to split a big task into smaller steps.
+              I review the suggestions and choose
+              which ones to add.
+            </p>
+
+            <p>
+              A small Python helper runs Claude Code,
+              and regular code checks the response
+              before it gets displayed.
+            </p>
+
+            <p>
+              The first real run failed because
+              Claude Code wasn't logged in and the
+              helper wasn't reading the error correctly.
+              Fixing this helped me understand how
+              to troubleshoot problems between the
+              AI model and the rest of the application.
+              I also used GitHub Codespaces to work
+              around device limitations.
+            </p>
+
+            <div class="tags">
+              <span>JavaScript</span>
+              <span>Python</span>
+              <span>Claude Code</span>
+            </div>
+
+            <a class="card-link"
+               href="https://github.com/ymo206/todo-list"
+               target="_blank"
+               rel="noopener noreferrer">
+              View GitHub Repository ↗
+            </a>
+          </article>
+
+          <!-- ARTIFACT 4 -->
+          <article class="artifact-card featured">
+            <div class="card-top">
+              <span class="artifact-number">
+                ARTIFACT 04
+              </span>
+
+              <span class="status complete">
+                Built · User Feedback Received
+              </span>
+            </div>
+
+            <div class="card-symbol">▤</div>
+            <h3>Internship Application Tracker</h3>
+
+            <p>
+              A web application that helps students
+              organize internship applications.
+              Users can add and edit applications,
+              track their statuses and deadlines,
+              search and filter results, and back
+              up their information using JSON
+              import and export. Applications
+              are saved in the browser.
+            </p>
+
+            <p>
+              I developed my Internship Application Tracker using
+              HTML, CSS, JavaScript, and Claude Code. Throughout
+              the project, I worked on improving the application
+              form, dashboard functionality, and overall design.
+              This experience helped me strengthen my development,
+              debugging, and testing skills while building a
+              practical application for students.
+            </p>
+
+            <p>
+              After testing the application, I shared it with another
+              student to get feedback on the overall design and
+              functionality. The feedback was positive about the clean
+              layout, with a suggestion to connect application dates
+              to different statuses. I thought this was a useful idea
+              that could make tracking applications easier in a
+              future update.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>GitHub Pages</span>
+            </div>
+
+            <a class="card-link"
+               href="https://ymo206.github.io/internship-application-tracker/"
+               target="_blank"
+               rel="noopener noreferrer">
+              View Live Project ↗
+            </a>
+
+            <a class="card-link"
+               href="https://github.com/ymo206/internship-application-tracker"
+               target="_blank"
+               rel="noopener noreferrer">
+              View GitHub Repository ↗
+            </a>
+          </article>
+
+          <!-- ARTIFACT 5: MOONSHOT - WEEK 8 UPDATE -->
+          <article class="artifact-card featured">
+            <div class="card-top">
+              <span class="artifact-number">
+                ARTIFACT 05
+              </span>
+
+              <span class="status planned">
+                In Progress
+              </span>
+            </div>
+
+            <div class="card-symbol">▦</div>
+            <h3>Career Dashboard</h3>
+
+            <p>
+              For my Moonshot project, I'm expanding
+              my original Internship Tracker into a
+              larger Career Dashboard. It gives students
+              one place to keep track of applications,
+              interviews, resumes, and their job
+              search progress.
+            </p>
+
+            <p>
+              I built and deployed the first version
+              with application management, a status
+              board, interview scheduling, analytics,
+              and resume organization. During Week 7,
+              I added drag and drop so applications
+              can be moved between status columns.
+              I also kept a dropdown for changing
+              statuses on mobile.
+            </p>
+
+            <p>
+              For Week 8, I added a full backup and
+              restore feature. Users can download
+              their applications, interviews, and
+              resume entries together in one JSON
+              file. They can also restore the file
+              later if they need to get their
+              saved information back.
+            </p>
+
+            <p>
+              I tested downloading and restoring a
+              backup, refreshing to make sure the
+              data stayed saved, and checking that
+              drag and drop still worked. All five
+              tests passed. This week helped me
+              understand how to handle saved data
+              more carefully and why it's important
+              to test existing features after making
+              changes. Next, I'll focus on final
+              testing and preparing my demonstration.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>JSON</span>
+              <span>localStorage</span>
+              <span>Claude Code</span>
+            </div>
+
+            <a class="card-link"
+               href="https://ymo206.github.io/career-dashboard/"
+               target="_blank"
+               rel="noopener noreferrer">
+              View Live Project ↗
+            </a>
+
+            <a class="card-link"
+               href="https://github.com/ymo206/career-dashboard"
+               target="_blank"
+               rel="noopener noreferrer">
+              View GitHub Repository ↗
+            </a>
+          </article>
+
         </div>
+      </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact">
-        <div class="container">
-            <h2>Contact</h2>
+      <div class="container">
+        <h2>Contact</h2>
 
-            <p class="section-description">
-                I'm interested in connecting with other
-                students, developers, and potential employers.
-                Feel free to reach out or check out my projects.
-            </p>
+        <p class="section-description">
+          I'm interested in connecting with other
+          students, developers, and potential employers.
+          Feel free to reach out or check out my projects.
+        </p>
 
-            <a class="button"
-               href="https://github.com/ymo206"
-               target="_blank"
-               rel="noopener noreferrer">
-                Visit My GitHub
-            </a>
-        </div>
+        <a class="button"
+           href="https://github.com/ymo206"
+           target="_blank"
+           rel="noopener noreferrer">
+          Visit My GitHub
+        </a>
+      </div>
     </section>
 
-</main>
+  </main>
 
-<footer>
+  <footer>
     <div class="container">
-        <p>
-            © 2026 Yusuf Mohamoud |
-            University of Washington Tacoma
-        </p>
+      <p>
+        © 2026 Yusuf Mohamoud |
+        University of Washington Tacoma
+      </p>
     </div>
-</footer>
+  </footer>
 
 </body>
 </html>
